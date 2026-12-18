@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated data & artifacts (keep sample plots if desired, ignore large datasets)
+data/generated/
+*.npz
+*.h5
+sim/outputs/datasets/
