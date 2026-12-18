@@ -1,0 +1,2 @@
+# Self-Calibrating-TinyML-Device-for-Predictive-Equipment-Failure-
+An edge-first, self-calibrating TinyML system for predictive maintenance on rotating machinery. It combines a wideband vibration digital twin, fixed-point C/Python feature extraction, &lt;32 KB on-device thermal calibration, a drift-vs-fault arbiter with freeze defence, and a TFLite Micro INT8 autoencoder with Ed25519 signing and TLS MQTT alerting.
